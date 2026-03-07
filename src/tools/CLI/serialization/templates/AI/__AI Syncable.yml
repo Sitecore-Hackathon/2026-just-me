@@ -1,0 +1,16 @@
+﻿---
+ID: "d62e521d-75c2-4c10-85a3-402e39f68b2f"
+Parent: "b529352f-370d-4456-9ed4-38b6e3f40e7e"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: /sitecore/templates/Foundation/AI/__AI Syncable
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260307T131500Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "daab3091-728e-4ded-89b3-787fe5dde793"

@@ -1,0 +1,14 @@
+{
+  "namespace": "Foundation.AI",
+  "references": [],
+  "items": {
+    "includes": [
+      {
+        "name": "Templates",
+        "path": "/sitecore/templates/Foundation/AI",
+        "scope": "ItemAndDescendants",
+        "allowedPushOperations": "CreateAndUpdate"
+      }
+    ]
+  }
+}
