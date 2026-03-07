@@ -1,0 +1,42 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Foundation.AI", "Foundation\AI\code\Foundation.AI.csproj", "{29FB4473-7FF2-408D-86D2-58D431070518}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Feature.Translation", "Feature\Translation\code\Feature.Translation.csproj", "{381A5935-EF07-49C7-B6D1-B33AA1C1840E}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Feature", "Feature", "{8F2F01E6-E409-4D26-B632-C02FF947449D}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Foundation", "Foundation", "{49964BE1-3C6C-4D6D-BAA2-1A6AD4A7F9DB}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Translation", "Translation", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "AI", "AI", "{0D0FE528-5A6C-4309-A3FD-E5C5BE83E84F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{29FB4473-7FF2-408D-86D2-58D431070518}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{29FB4473-7FF2-408D-86D2-58D431070518}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{29FB4473-7FF2-408D-86D2-58D431070518}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{29FB4473-7FF2-408D-86D2-58D431070518}.Release|Any CPU.Build.0 = Release|Any CPU
+		{381A5935-EF07-49C7-B6D1-B33AA1C1840E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{381A5935-EF07-49C7-B6D1-B33AA1C1840E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{381A5935-EF07-49C7-B6D1-B33AA1C1840E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{381A5935-EF07-49C7-B6D1-B33AA1C1840E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{29FB4473-7FF2-408D-86D2-58D431070518} = {0D0FE528-5A6C-4309-A3FD-E5C5BE83E84F}
+		{381A5935-EF07-49C7-B6D1-B33AA1C1840E} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{02EA681E-C7D8-13C7-8484-4AC65E1B71E8} = {8F2F01E6-E409-4D26-B632-C02FF947449D}
+		{0D0FE528-5A6C-4309-A3FD-E5C5BE83E84F} = {49964BE1-3C6C-4D6D-BAA2-1A6AD4A7F9DB}
+	EndGlobalSection
+EndGlobal
